@@ -41,8 +41,8 @@
   </header>
   <main id="map" aria-label="Mapa territorial de adjudicaciones"></main>
   <aside id="lote-panel" aria-live="polite" aria-label="Ficha del lote"></aside>
-  <aside class="legend"><strong>Cómo leer el mapa</strong><p>Cada color identifica un lote. Sus municipios conservan ese mismo color y sus límites se ven en todo momento.</p><p><span class="hospital-dot"></span>Hospital público</p><p><span class="local-dot"></span>Local NOVAEDAT</p></aside>
-  <div class="source-note">Cartografía: Generalitat Valenciana / ICV y Conselleria de Sanitat · Datos abiertos CC BY</div>
+  <aside class="legend"><strong>Cómo leer el mapa</strong><p>Cada color identifica un lote. Sus municipios conservan ese mismo color y sus límites se ven en todo momento.</p><p><span class="hospital-dot"></span>Hospital público</p><p><span class="local-dot"></span>Local NOVAEDAT</p><p id="local-count"></p></aside>
+  <div class="source-note">Cartografía: Generalitat Valenciana / ICV y Conselleria de Sanitat · Datos abiertos CC BY · Portales: D. G. del Catastro (INSPIRE)</div>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/proj4js/2.9.0/proj4.js"></script>
   <script>
@@ -70,7 +70,10 @@
       "limite": "10/05/2027",
       "tacrc": "Levantado",
       "direccion": "C/ Gracia, 21 · Castellón de la Plana",
-      "ubicacionMapa": "Punto pendiente de verificar"
+      "coordenadas": [
+        39.986974,
+        -0.034559
+      ]
     },
     "2": {
       "locales": "Sí",
@@ -85,8 +88,11 @@
       "amueblamiento": "Terminado",
       "tacrc": "Resuelto",
       "direccion": "Av. Juan de Austria, 30 · Puerto de Sagunto",
-      "ubicacionMapa": "Punto pendiente de verificar",
-      "observaciones": "Contratos locales y CHECK DOC indican el número 30; Lotes indica el 26."
+      "observaciones": "Contratos locales y CHECK DOC indican el número 30; Lotes indica el 26.",
+      "coordenadas": [
+        39.665495,
+        -0.236038
+      ]
     },
     "3": {
       "locales": "Sí",
@@ -102,8 +108,8 @@
       "tacrc": "Levantado",
       "direccion": "C/ Duque de Gaeta, 39 · Camins al Grau · 46022 València",
       "coordenadas": [
-        39.468089,
-        -0.349284
+        39.468036,
+        -0.349116
       ]
     },
     "5": {
@@ -121,7 +127,7 @@
       "direccion": "C/ Polo y Peyrolón, 18 · Bajos izquierdo y derecho · 46021 València",
       "coordenadas": [
         39.472754,
-        -0.355204
+        -0.355203
       ]
     },
     "6": {
@@ -135,7 +141,10 @@
       "limite": "10/05/2027",
       "tacrc": "Levantado",
       "direccion": "C/ Mare de Déu de Campanar, 15 · València",
-      "ubicacionMapa": "Punto pendiente de verificar"
+      "coordenadas": [
+        39.481252,
+        -0.396593
+      ]
     },
     "7": {
       "locales": "Sí",
@@ -154,7 +163,8 @@
         39.147985,
         -0.433825
       ],
-      "observaciones": "Apertura: 02/11 en Seguimiento y 03/11 en Lotes."
+      "observaciones": "Apertura: 02/11 en Seguimiento y 03/11 en Lotes.",
+      "ubicacionMapa": "Ubicación aproximada entre los números 29 y 35. El 31 no figura en el callejero catastral."
     },
     "8": {
       "locales": "Sí",
@@ -166,8 +176,12 @@
       "solicitudAutorizacion": "30/06/2026",
       "limite": "24/03/2027",
       "direccion": "C/ Madrid, 22–24 · Gandia (Valencia)",
-      "ubicacionMapa": "Punto pendiente de verificar",
-      "observaciones": "Firma: 21/09/2026 en Lotes y 23/09/2026 en Seguimiento."
+      "observaciones": "Firma: 21/09/2026 en Lotes y 23/09/2026 en Seguimiento.",
+      "coordenadas": [
+        38.96488,
+        -0.18929
+      ],
+      "ubicacionMapa": "Local compartido con Infancia y Adolescencia. Punto en el número 22."
     },
     "9": {
       "locales": "Sí",
@@ -184,9 +198,10 @@
       "tacrc": "Levantado",
       "direccion": "C/ Félix J. Martínez, 31 · Bajo 2 / C/ Montesa, 14 · Xàtiva",
       "coordenadas": [
-        38.985262,
-        -0.530761
-      ]
+        38.984814,
+        -0.532441
+      ],
+      "ubicacionMapa": "Punto situado en el acceso de C/ Montesa, 14."
     },
     "10": {
       "locales": "Sí",
@@ -197,8 +212,11 @@
       "fuentes": "Seguimiento: K4–K9. Lotes: K7.",
       "limite": "24/03/2027",
       "direccion": "C/ Sabadell, 21 · Alcoi",
-      "ubicacionMapa": "Punto pendiente de verificar",
-      "observaciones": "Firma: 21/09/2026 en Lotes y 23/09/2026 en Seguimiento."
+      "observaciones": "Firma: 21/09/2026 en Lotes y 23/09/2026 en Seguimiento.",
+      "coordenadas": [
+        38.708294,
+        -0.466419
+      ]
     },
     "11": {
       "locales": "Sí",
@@ -210,8 +228,12 @@
       "limite": "24/03/2027",
       "amueblamiento": "Pedido (13/01)",
       "direccion": "Av. Marina Baixa, 2 · Edificio Coblanca 30 · Benidorm",
-      "ubicacionMapa": "Punto pendiente de verificar",
-      "observaciones": "Firma: 21/09/2026 en Lotes y 23/09/2026 en Seguimiento."
+      "observaciones": "Firma: 21/09/2026 en Lotes y 23/09/2026 en Seguimiento.",
+      "coordenadas": [
+        38.534404,
+        -0.158766
+      ],
+      "ubicacionMapa": "Ubicación aproximada: referencia catastral 2X. Acceso al edificio pendiente de confirmar."
     },
     "12": {
       "locales": "Sí",
@@ -224,8 +246,11 @@
       "limite": "24/03/2027",
       "amueblamiento": "Terminado",
       "direccion": "C/ Pedro Cano Izquierdo, 28 · Mutxamel (Alicante)",
-      "ubicacionMapa": "Punto pendiente de verificar",
-      "observaciones": "Firma: 21/09/2026 en Lotes y 23/09/2026 en Seguimiento."
+      "observaciones": "Firma: 21/09/2026 en Lotes y 23/09/2026 en Seguimiento.",
+      "coordenadas": [
+        38.416838,
+        -0.443217
+      ]
     },
     "15": {
       "locales": "Sí",
@@ -237,8 +262,11 @@
       "limite": "24/03/2027",
       "amueblamiento": "Terminado",
       "direccion": "Av. Alicante, 132 · Edificio RESMED · Elche (Alicante)",
-      "ubicacionMapa": "Punto pendiente de verificar",
-      "observaciones": "Firma: 21/09/2026 en Lotes y 23/09/2026 en Seguimiento."
+      "observaciones": "Firma: 21/09/2026 en Lotes y 23/09/2026 en Seguimiento.",
+      "coordenadas": [
+        38.271518,
+        -0.672229
+      ]
     },
     "16": {
       "locales": "Sí",
@@ -250,8 +278,11 @@
       "limite": "24/03/2027",
       "amueblamiento": "Pedido (13/01)",
       "direccion": "C/ Oriolanos Ausentes, 11 · Orihuela (Alicante)",
-      "ubicacionMapa": "Punto pendiente de verificar",
-      "observaciones": "Firma: 21/09/2026 en Lotes y 23/09/2026 en Seguimiento."
+      "observaciones": "Firma: 21/09/2026 en Lotes y 23/09/2026 en Seguimiento.",
+      "coordenadas": [
+        38.079502,
+        -0.948923
+      ]
     },
     "17": {
       "locales": "Sí",
@@ -266,8 +297,9 @@
       "direccion": "Av. Masnou, 36 B · 03710 Calp (Alicante)",
       "coordenadas": [
         38.643363,
-        0.03902
-      ]
+        0.039018
+      ],
+      "ubicacionMapa": "Punto en el número 36. Acceso B pendiente de confirmar."
     },
     "18": {
       "locales": "Sí",
@@ -279,8 +311,11 @@
       "limite": "24/03/2027",
       "amueblamiento": "Pedido (13/01)",
       "direccion": "C/ Clemente Gosálvez, 15 · Torrevieja",
-      "ubicacionMapa": "Punto pendiente de verificar",
-      "observaciones": "Firma: 21/09/2026 en Lotes y 23/09/2026 en Seguimiento."
+      "observaciones": "Firma: 21/09/2026 en Lotes y 23/09/2026 en Seguimiento.",
+      "coordenadas": [
+        37.977484,
+        -0.683884
+      ]
     }
   },
   "infancia": {
@@ -298,8 +333,8 @@
       "autorizacion": "28/09/2026",
       "direccion": "C/ Bellver, 22 · Entresuelo 3 · 12003 Castelló de la Plana",
       "coordenadas": [
-        39.983239,
-        -0.034393
+        39.983226,
+        -0.034404
       ]
     },
     "2": {
@@ -316,8 +351,8 @@
       "autorizacion": "28/09/2026",
       "direccion": "C/ San Manuel, 67 · Bajo · Vila-real (Castellón)",
       "coordenadas": [
-        39.936959,
-        -0.108105
+        39.936769,
+        -0.108309
       ]
     },
     "3": {
@@ -334,9 +369,10 @@
       "autorizacion": "23/10/2026",
       "direccion": "Av. Juan de Austria, 26 · Piso A · Sagunto (Valencia)",
       "coordenadas": [
-        39.66624,
-        -0.235209
-      ]
+        39.665699,
+        -0.235823
+      ],
+      "ubicacionMapa": "Ubicación aproximada: dos entradas catastrales para el 26. Acceso A pendiente de confirmar."
     },
     "5": {
       "locales": "No",
@@ -362,7 +398,7 @@
       "direccion": "C/ Azcárraga, 37 · Bajo · 46008 Valencia",
       "coordenadas": [
         39.474073,
-        -0.391001
+        -0.391
       ],
       "observaciones": "Firma: 29/07/2026 en Lotes y 26/07/2026 en Seguimiento."
     },
@@ -388,7 +424,11 @@
       "solicitudAutorizacion": "30/06/2026",
       "limite": "13/04/2027",
       "direccion": "C/ Madrid, 22–24 · Gandia (Valencia)",
-      "ubicacionMapa": "Punto pendiente de verificar"
+      "coordenadas": [
+        38.96488,
+        -0.18929
+      ],
+      "ubicacionMapa": "Local compartido con Adultos. Punto en el número 22."
     },
     "13": {
       "locales": "Sí",
@@ -403,10 +443,9 @@
       "amueblamiento": "Terminado",
       "direccion": "C/ Anguila, 1 · 03540 Alicante",
       "coordenadas": [
-        38.371435,
-        -0.420514
-      ],
-      "ubicacionMapa": "Punto conservado del mapa anterior; portal 1 pendiente de verificar"
+        38.362444,
+        -0.416208
+      ]
     },
     "17": {
       "locales": "Sí",
@@ -424,7 +463,8 @@
       "coordenadas": [
         38.84078,
         0.10574
-      ]
+      ],
+      "ubicacionMapa": "Ubicación aproximada. El portal 1 no figura en el callejero catastral."
     }
   }
 };
@@ -460,21 +500,26 @@
       const hospitalHtml=hospitals.length ? hospitals.map(h=>{const x=h.properties; const location=[x.CEN_NOMBCA,x.CEN_NUMCAL,x.CEN_CODPOS].filter(Boolean).join(' · '); return `<p class="address"><strong>${x.CEN_DESCLA}</strong><br>${location||'Ubicación no registrada'}</p>`;}).join('') : '<p class="address empty">Sin hospital registrado para esta zona</p>';
       const address=d.direccion||'Sin dirección de local registrada';
       const note=d.observaciones?`<div class="panel-section"><h3>Observaciones</h3><p class="address">${d.observaciones}</p></div>`:'';
+      const zoomLocal=d.coordenadas?'<button id="zoom-local" style="margin-top:10px;background:#112d4e" type="button">Ver local en el mapa</button>':'';
       const locationNote=d.ubicacionMapa?`<p class="source-detail">${d.ubicacionMapa}</p>`:'';
       const sourceNote=`<div class="panel-section source-detail"><strong>Fuente: ADJUDICACIONES HD · 17/12/2026</strong><br>Previsiones y situación: «SEGUIMIENTO Y PREV APERTURAS». Contratos y direcciones contrastados con «Lotes», «Direcciones» «CONTRATOS LOCALES» y «CHECK DOC». ${d.fuentes}<br>Las previsiones sin año se conservan como aparecen en el Excel. Una fecha prevista no confirma la apertura.</div>`;
       const p=document.getElementById('lote-panel');
-      p.innerHTML=`<button id="close-panel" type="button" aria-label="Cerrar ficha">×</button><h2>${loteTitle(l)}</h2><p class="area">${area}</p><div class="facts">${facts.map(([label,value])=>`<div class="fact"><dt>${label}</dt><dd>${value}</dd></div>`).join('')}</div><div class="panel-section"><h3>Dirección del local</h3><p class="address ${d.direccion?'':'empty'}">${address}</p>${locationNote}</div><div class="panel-section"><h3>Hospital de referencia</h3>${hospitalHtml}</div>${note}${sourceNote}`;
-      p.classList.add('open');
-      document.getElementById('close-panel').onclick=()=>p.classList.remove('open');
+      p.innerHTML=`<button id="close-panel" type="button" aria-label="Cerrar ficha">×</button><h2>${loteTitle(l)}</h2><p class="area">${area}</p><div class="facts">${facts.map(([label,value])=>`<div class="fact"><dt>${label}</dt><dd>${value}</dd></div>`).join('')}</div><div class="panel-section"><h3>Dirección del local</h3><p class="address ${d.direccion?'':'empty'}">${address}</p>${locationNote}${zoomLocal}</div><div class="panel-section"><h3>Hospital de referencia</h3>${hospitalHtml}</div>${note}${sourceNote}`;
+      p.classList.add('open'); p.scrollTop=0;
+      document.getElementById('lote-select').value=String(l.numero);
+      if(d.coordenadas)document.getElementById('zoom-local').onclick=()=>{p.classList.remove('open');map.closePopup();map.setView(d.coordenadas,17,{animate:false});document.getElementById('lote-select').value='';};
+      document.getElementById('close-panel').onclick=()=>{p.classList.remove('open');document.getElementById('lote-select').value='';};
     }
     function updateVisibility() { const close = map.getZoom() >= 10; labels.lotes.forEach(label => label.getElement()?.style.setProperty('opacity', close ? '.36' : '1')); labels.municipios.forEach(label => close ? label.addTo(map) : map.removeLayer(label)); }
     function draw(kind) {
       clearMap();
       document.getElementById('lote-panel').classList.remove('open');
       const lotes=loteConfig[kind].map(([numero,nombre,departamento,titulo],index)=>({numero,nombre,departamento,titulo,color:palette[index]}));
+      const total=lotes.filter(l=>loteDetails[kind][l.numero].coordenadas).length;
+      document.getElementById('local-count').textContent=total+' locales en el mapa · '+lotes.length+' lotes';
       const select=document.getElementById('lote-select');
       select.innerHTML='<option value="">Consultar hospital…</option>'+[...lotes].sort((a,b)=>a.numero-b.numero).map(l=>`<option value="${l.numero}">${loteTitle(l)}</option>`).join('');
-      select.onchange=()=>{const l=lotes.find(l=>String(l.numero)===select.value);if(l)showLotePanel(l,kind);};
+      select.onchange=()=>{const l=lotes.find(l=>String(l.numero)===select.value);if(l)showLotePanel(l,kind);else document.getElementById('lote-panel').classList.remove('open');};
       const byDepartment=Object.fromEntries(lotes.map(x=>[x.departamento,x]));
       const departments=source.departamentos.features.filter(f=>byDepartment[f.properties.DPTOCRC]);
       const splitMunicipalities=new Set(['46250','46169','46237','03014','03065','03099','03121','03133']);
@@ -491,8 +536,8 @@
       municipalityLayer.eachLayer(layer=>{const c=layer.getBounds().getCenter(); const label=addLabel(c,cleanText(layer.feature.properties.NOMBRE),'municipio-label',[150,18]); labels.municipios.push(label);});
       detailedHealthZoneLayer.eachLayer(layer=>{const c=layer.getBounds().getCenter(); const label=addLabel(c,layer.feature.properties.NOMBRE,'municipio-label',[180,18]); labels.municipios.push(label);});
       source.hospitales.features.filter(h=>departments.some(d=>containsPoint(h.geometry.coordinates,d.geometry))).forEach(h=>{const [lng,lat]=h.geometry.coordinates; const marker=L.circleMarker([lat,lng],{radius:6,color:'#fff',weight:1.5,fillColor:'#1477be',fillOpacity:1}).bindPopup(`<b>${h.properties.CEN_DESCLA}</b><br>${h.properties.CEN_NOMBCA||''}`); marker.addTo(map); activeLayers.push(marker);});
-      lotes.forEach(l=>{const d=loteDetails[kind][l.numero]||{}; if(!d.direccion||!Array.isArray(d.coordenadas))return; const marker=L.circleMarker(d.coordenadas,{radius:6,color:'#fff',weight:1.5,fillColor:'#ffc72c',fillOpacity:1}).bindPopup(`<b>Local NOVAEDAT · Lote ${l.numero}</b><br>${d.direccion}`); marker.on('click',()=>showLotePanel(l,kind)); marker.addTo(map); activeLayers.push(marker);});
-      map.fitBounds(departmentLayer.getBounds(),{padding:[18,18]}); updateVisibility();
+      lotes.forEach(l=>{const d=loteDetails[kind][l.numero]||{}; if(!d.direccion||!Array.isArray(d.coordenadas))return; const marker=L.circleMarker(d.coordenadas,{radius:7,color:'#513900',weight:1.7,fillColor:'#ffc72c',fillOpacity:1}).bindPopup(`<b>Local NOVAEDAT · Lote ${l.numero}</b><br>${d.direccion}${d.ubicacionMapa?`<br>${d.ubicacionMapa}`:""}`); marker.on('click',()=>showLotePanel(l,kind)); marker.addTo(map); activeLayers.push(marker);});
+      const bounds=departmentLayer.getBounds();lotes.forEach(l=>{const pt=loteDetails[kind][l.numero].coordenadas;if(pt)bounds.extend(pt);});map.fitBounds(bounds,{padding:[18,18]}); updateVisibility();
     }
     const dataVersion='20261021-sharepoint';
     Promise.all(['departamentos-25830.geojson','municipios-25830.geojson','hospitales-25830.geojson','zonas-salud-valencia-25830.geojson','zonas-salud-alicante-25830.geojson'].map(name=>fetch(`datos-mapa/${name}?v=${dataVersion}`).then(r=>{if(!r.ok)throw new Error(name);return r.json();}))).then(([d,m,h,zv,za])=>{source={departamentos:{...d,features:d.features.map(convertFeature)},municipios:{...m,features:m.features.map(convertFeature)},hospitales:{...h,features:h.features.map(convertFeature)},zonasValencia:{...zv,features:zv.features.map(convertFeature)},zonasAlicante:{...za,features:za.features.map(convertFeature)}}; draw('adultos');}).catch(()=>alert('No se pudieron cargar las capas cartográficas. Comprueba que la carpeta datos-mapa está junto al HTML.'));
