@@ -32,7 +32,7 @@
   <header>
     <h1>Adjudicaciones Novaedat · mapa territorial</h1>
     <p>Áreas sanitarias asignadas; amplía el mapa para ver sus municipios y hospitales.</p>
-    <p class="update-line">Excel actualizado: 21/10/2026 · 17:48 (Madrid) · 3 centros en funcionamiento según seguimiento</p>
+    <p class="update-line">Excel actualizado: 17/12/2026 · 11:04 (Madrid) · 8 centros en funcionamiento</p>
     <nav aria-label="Tipo de adjudicación">
       <button id="adultos" type="button" aria-selected="true">Adultos · 15 lotes</button>
       <button id="infancia" type="button" aria-selected="false">Infancia y adolescencia · 9 lotes</button>
@@ -60,333 +60,371 @@
     const loteDetails = {
   "adultos": {
     "1": {
-      "locales": "En proceso de firma",
-      "situacion": "Precontrato · local en proceso de firma",
-      "prevision": "2ª Quincena DICIEMBRE",
+      "locales": "Reserva firmada · alquiler pendiente de firma",
+      "lic": "Contrato firmado",
+      "situacion": "Pendiente de preparar planos y mediciones",
+      "prevision": "1ª quincena enero",
       "operativo": false,
-      "lic": "Adjudicado · pendiente de contrato",
+      "fuentes": "Seguimiento: C4–C9. Lotes: B7.",
+      "fechaContrato": "09/11/2026",
+      "limite": "10/05/2027",
       "tacrc": "Levantado",
-      "fuentes": "Seguimiento: C5, C7, C8; Lotes: B7.",
       "direccion": "C/ Gracia, 21 · Castellón de la Plana",
-      "ubicacionMapa": "Dirección disponible · punto pendiente de verificar"
+      "ubicacionMapa": "Punto pendiente de verificar"
     },
     "2": {
       "locales": "Sí",
-      "situacion": "INICIO DE OBRAS 5/10/2026",
-      "prevision": "1ª QUINCENA DICIEMBRE",
-      "operativo": false,
       "lic": "Contrato firmado",
+      "situacion": "Finalizadas obras 27/11/26 (pendiente de luz)",
+      "prevision": "1.ª quincena de diciembre · pendiente de actualización",
+      "operativo": false,
+      "fuentes": "Seguimiento: D4–D9. Lotes: C7.",
       "fechaContrato": "03/08/2026",
+      "solicitudAutorizacion": "27/10/2026",
+      "limite": "01/02/2027",
+      "amueblamiento": "Terminado",
       "tacrc": "Resuelto",
-      "solicitudAutorizacion": "Pendiente de solicitar · 15/10/2026",
-      "direccion": "Av. Juan de Austria, 26 · Puerto de Sagunto (Valencia)",
-      "coordenadas": [
-        39.66624,
-        -0.235209
-      ],
-      "fuentes": "Seguimiento: D5, D7, D8; Lotes: C7."
+      "direccion": "Av. Juan de Austria, 30 · Puerto de Sagunto",
+      "ubicacionMapa": "Punto pendiente de verificar",
+      "observaciones": "Contratos locales y CHECK DOC indican el número 30; Lotes indica el 26."
     },
     "3": {
       "locales": "Sí",
-      "situacion": "INICIO DE OBRAS 22/10/26",
-      "prevision": "1ª QUINCENA ENERO",
+      "lic": "Contrato firmado",
+      "situacion": "Pendiente de inspección",
+      "prevision": "1.ª quincena de diciembre · pendiente de actualización",
       "operativo": false,
-      "lic": "Adjudicado · pendiente de contrato",
-      "tacrc": "Levantado",
+      "fuentes": "Seguimiento: E4–E9. Lotes: D7.",
+      "fechaContrato": "09/11/2026",
       "solicitudAutorizacion": "15/09/2026",
+      "limite": "10/05/2027",
+      "amueblamiento": "Terminado",
+      "tacrc": "Levantado",
       "direccion": "C/ Duque de Gaeta, 39 · Camins al Grau · 46022 València",
       "coordenadas": [
         39.468089,
         -0.349284
-      ],
-      "fuentes": "Seguimiento: E5, E7, E8; Lotes: D7."
+      ]
     },
     "5": {
       "locales": "Sí",
-      "situacion": "EN FUNCIONAMIENTO",
+      "lic": "Contrato firmado",
+      "situacion": "En funcionamiento",
       "prevision": "07/08/2026",
       "operativo": true,
-      "lic": "Contrato firmado",
+      "fuentes": "Seguimiento: F4–F9. Lotes: F7.",
       "fechaContrato": "03/08/2026",
-      "tacrc": "Resuelto",
       "solicitudAutorizacion": "10/03/2026",
-      "tasas": "si",
       "amueblamiento": "Terminado",
+      "tasas": "Sí",
+      "tacrc": "Resuelto",
       "direccion": "C/ Polo y Peyrolón, 18 · Bajos izquierdo y derecho · 46021 València",
       "coordenadas": [
         39.472754,
         -0.355204
-      ],
-      "fuentes": "Seguimiento: F5, F7, F8; Lotes: F7."
+      ]
     },
     "6": {
-      "locales": "No",
-      "situacion": "No consta en seguimiento",
-      "prevision": "No consta en seguimiento",
+      "locales": "Sí",
+      "lic": "Contrato firmado",
+      "situacion": "Pendiente de preparar planos y mediciones",
+      "prevision": "2ª quincena enero",
       "operativo": false,
-      "lic": "Adjudicado · pendiente de contrato",
+      "fuentes": "Seguimiento: G4–G9. Lotes: G7.",
+      "fechaContrato": "09/11/2026",
+      "limite": "10/05/2027",
       "tacrc": "Levantado",
-      "fuentes": "Seguimiento: G5, G7, G8; Lotes: G7."
+      "direccion": "C/ Mare de Déu de Campanar, 15 · València",
+      "ubicacionMapa": "Punto pendiente de verificar"
     },
     "7": {
       "locales": "Sí",
-      "situacion": "PENDIENTE VISITA INSPECCIÓN",
-      "prevision": "2ª QUINCENA OCTUBRE",
-      "operativo": false,
       "lic": "Contrato firmado",
+      "situacion": "En funcionamiento",
+      "prevision": "Noviembre de 2026",
+      "operativo": true,
+      "fuentes": "Seguimiento: H4–H9. Lotes: H7.",
       "fechaContrato": "03/08/2026",
-      "tacrc": "Resuelto",
       "solicitudAutorizacion": "04/08/2026",
-      "tasas": "Pagadas",
       "amueblamiento": "Terminado",
+      "tasas": "Pagadas",
+      "tacrc": "Resuelto",
       "direccion": "C/ O'Donnell, 31 · Bajo · 46600 Alzira (Valencia)",
       "coordenadas": [
         39.147985,
         -0.433825
       ],
-      "fuentes": "Seguimiento: H5, H7, H8; Lotes: H7."
+      "observaciones": "Apertura: 02/11 en Seguimiento y 03/11 en Lotes."
     },
     "8": {
       "locales": "Sí",
-      "situacion": "PENDIENTE MEDICIONES (SEMANA DEL 20 DE NOVIEMBRE)",
-      "prevision": "2ª QUINCENA ENERO",
-      "operativo": false,
       "lic": "Contrato firmado",
-      "observaciones": "Fecha de firma por contrastar: Lotes indica 21/09/26; Seguimiento indica 23/09/2026.",
-      "fuentes": "Seguimiento: I5, I7, I8; Lotes: I7.",
+      "situacion": "Presupuesto obra ok (inicio 21/12/26)",
+      "prevision": "2ª quincena enero",
+      "operativo": false,
+      "fuentes": "Seguimiento: I4–I9. Lotes: I7.",
+      "solicitudAutorizacion": "30/06/2026",
+      "limite": "24/03/2027",
       "direccion": "C/ Madrid, 22–24 · Gandia (Valencia)",
-      "ubicacionMapa": "Dirección disponible · punto pendiente de verificar"
+      "ubicacionMapa": "Punto pendiente de verificar",
+      "observaciones": "Firma: 21/09/2026 en Lotes y 23/09/2026 en Seguimiento."
     },
     "9": {
       "locales": "Sí",
-      "situacion": "PENDIENTE EJECUCIÓN OBRAS (ULTIMA SEMANA OCTUBRE)",
-      "prevision": "1ª QUINCENA ENERO",
+      "lic": "Contrato firmado",
+      "situacion": "Previsión fin de obras 18/12/2026",
+      "prevision": "2ª quincena diciembre",
       "operativo": false,
-      "lic": "Adjudicado · pendiente de contrato",
-      "tacrc": "Levantado",
+      "fuentes": "Seguimiento: J4–J9. Lotes: J7.",
+      "fechaContrato": "09/11/2026",
       "solicitudAutorizacion": "07/08/2026",
+      "limite": "10/05/2027",
+      "amueblamiento": "Pedido (16/12)",
       "tasas": "Pagadas",
-      "direccion": "C/ Félix J. Martínez, 31 · 46800 Xàtiva (Valencia)",
+      "tacrc": "Levantado",
+      "direccion": "C/ Félix J. Martínez, 31 · Bajo 2 / C/ Montesa, 14 · Xàtiva",
       "coordenadas": [
         38.985262,
         -0.530761
-      ],
-      "fuentes": "Seguimiento: J5, J7, J8; Lotes: J7."
+      ]
     },
     "10": {
       "locales": "Sí",
-      "situacion": "Visita técnica · lunes 26 de octubre",
-      "prevision": "1ª QUINCENA ENERO",
-      "operativo": false,
       "lic": "Contrato firmado",
-      "observaciones": "Fecha de firma por contrastar: Lotes indica 21/09/26; Seguimiento indica 23/09/2026. Local: Seguimiento indica «Sí»; Lotes señala «Reserva» en la fila Obra. Dirección no disponible.",
-      "fuentes": "Seguimiento: K5, K7, K8; Lotes: K7."
+      "situacion": "Pendiente presupuesto obra (inicio enero 27)",
+      "prevision": "1ª quincena febrero",
+      "operativo": false,
+      "fuentes": "Seguimiento: K4–K9. Lotes: K7.",
+      "limite": "24/03/2027",
+      "direccion": "C/ Sabadell, 21 · Alcoi",
+      "ubicacionMapa": "Punto pendiente de verificar",
+      "observaciones": "Firma: 21/09/2026 en Lotes y 23/09/2026 en Seguimiento."
     },
     "11": {
       "locales": "Sí",
-      "situacion": "(DIBUJADO SEMANA 26 OCTUBRE)",
-      "prevision": "1ª QUINCENA ENERO",
-      "operativo": false,
       "lic": "Contrato firmado",
-      "observaciones": "Fecha de firma por contrastar: Lotes indica 21/09/26; Seguimiento indica 23/09/2026. Local: Seguimiento indica «Sí»; Lotes señala negociación de arrendamiento. Dirección completa no disponible.",
-      "fuentes": "Seguimiento: L5, L7, L8; Lotes: L7."
+      "situacion": "Inicio de obras 15/12/2026",
+      "prevision": "2ª quincena enero",
+      "operativo": false,
+      "fuentes": "Seguimiento: L4–L9. Lotes: L7.",
+      "limite": "24/03/2027",
+      "amueblamiento": "Pedido (13/01)",
+      "direccion": "Av. Marina Baixa, 2 · Edificio Coblanca 30 · Benidorm",
+      "ubicacionMapa": "Punto pendiente de verificar",
+      "observaciones": "Firma: 21/09/2026 en Lotes y 23/09/2026 en Seguimiento."
     },
     "12": {
       "locales": "Sí",
-      "situacion": "INICIO DE OBRAS 13/10/26",
-      "prevision": "2ª QUINCENA NOVIEMBRE",
-      "operativo": false,
       "lic": "Contrato firmado",
-      "observaciones": "Fecha de firma por contrastar: Lotes indica 21/09/26; Seguimiento indica 23/09/2026.",
-      "solicitudAutorizacion": "Pendiente de solicitar · 15/10/2026",
-      "fuentes": "Seguimiento: M5, M7, M8; Lotes: M7.",
+      "situacion": "Pasada inspección 15/12/2026",
+      "prevision": "1.ª quincena de diciembre · pendiente de actualización",
+      "operativo": false,
+      "fuentes": "Seguimiento: M4–M9. Lotes: M7.",
+      "solicitudAutorizacion": "27/10/2026",
+      "limite": "24/03/2027",
+      "amueblamiento": "Terminado",
       "direccion": "C/ Pedro Cano Izquierdo, 28 · Mutxamel (Alicante)",
-      "ubicacionMapa": "Dirección disponible · punto pendiente de verificar"
+      "ubicacionMapa": "Punto pendiente de verificar",
+      "observaciones": "Firma: 21/09/2026 en Lotes y 23/09/2026 en Seguimiento."
     },
     "15": {
       "locales": "Sí",
-      "situacion": "PLANO DE ACTUACIONES REALIZADO (PENDIENTE PRESUPUESTO DE OBRA)",
-      "prevision": "2ª QUINCENA NOVIEMBRE",
-      "operativo": false,
       "lic": "Contrato firmado",
-      "observaciones": "Fecha de firma por contrastar: Lotes indica 21/09/26; Seguimiento indica 23/09/2026.",
-      "fuentes": "Seguimiento: N5, N7, N8; Lotes: P7.",
+      "situacion": "Previsión fin de obras 30/12/2026",
+      "prevision": "1ª quincena enero",
+      "operativo": false,
+      "fuentes": "Seguimiento: N4–N9. Lotes: P7.",
+      "limite": "24/03/2027",
+      "amueblamiento": "Terminado",
       "direccion": "Av. Alicante, 132 · Edificio RESMED · Elche (Alicante)",
-      "ubicacionMapa": "Dirección disponible · punto pendiente de verificar"
+      "ubicacionMapa": "Punto pendiente de verificar",
+      "observaciones": "Firma: 21/09/2026 en Lotes y 23/09/2026 en Seguimiento."
     },
     "16": {
-      "locales": "Reserva",
-      "situacion": "PENDIENTE DE VISITA 1ª SEM. NOVIEMBRE",
-      "prevision": "2ª QUINCENA ENERO",
-      "operativo": false,
+      "locales": "Sí",
       "lic": "Contrato firmado",
-      "observaciones": "Fecha de firma por contrastar: Lotes indica 21/09/26; Seguimiento indica 23/09/2026.",
-      "fuentes": "Seguimiento: O5, O7, O8; Lotes: Q7.",
+      "situacion": "Inicio de obras 21/12/2026",
+      "prevision": "2ª quincena enero",
+      "operativo": false,
+      "fuentes": "Seguimiento: O4–O9. Lotes: Q7.",
+      "limite": "24/03/2027",
+      "amueblamiento": "Pedido (13/01)",
       "direccion": "C/ Oriolanos Ausentes, 11 · Orihuela (Alicante)",
-      "ubicacionMapa": "Dirección disponible · punto pendiente de verificar"
+      "ubicacionMapa": "Punto pendiente de verificar",
+      "observaciones": "Firma: 21/09/2026 en Lotes y 23/09/2026 en Seguimiento."
     },
     "17": {
       "locales": "Sí",
-      "situacion": "INICIO DE OBRAS 13/10/26",
-      "prevision": "1ª SEMANA NOVIEMBRE",
-      "operativo": false,
       "lic": "Contrato firmado",
-      "observaciones": "Fecha de firma por contrastar: Lotes indica 21/09/26; Seguimiento indica 23/09/2026.",
-      "tacrc": "Pendiente 18/08 · sin actualización",
+      "situacion": "En funcionamiento",
+      "prevision": "16/12/2026",
+      "operativo": true,
+      "fuentes": "Seguimiento: P4–P9. Lotes: R7.",
+      "fechaContrato": "21/09/2026",
       "solicitudAutorizacion": "08/09/2026",
-      "amueblamiento": "21/10/2026",
+      "amueblamiento": "Terminado",
       "direccion": "Av. Masnou, 36 B · 03710 Calp (Alicante)",
       "coordenadas": [
         38.643363,
         0.03902
-      ],
-      "fuentes": "Seguimiento: P5, P7, P8; Lotes: R7."
+      ]
     },
     "18": {
-      "locales": "No",
-      "situacion": "PENDIENTE DE VISITA 1ª SEM. NOVIEMBRE",
-      "prevision": "No consta en seguimiento",
-      "operativo": false,
+      "locales": "Sí",
       "lic": "Contrato firmado",
-      "observaciones": "Fecha de firma por contrastar: Lotes indica 21/09/26; Seguimiento indica 23/09/2026.",
-      "fuentes": "Seguimiento: Q5, Q7, Q8; Lotes: S7."
+      "situacion": "Pendiente presupuesto obra (inicio 14/12/26)",
+      "prevision": "2ª quincena enero",
+      "operativo": false,
+      "fuentes": "Seguimiento: Q4–Q9. Lotes: S7.",
+      "limite": "24/03/2027",
+      "amueblamiento": "Pedido (13/01)",
+      "direccion": "C/ Clemente Gosálvez, 15 · Torrevieja",
+      "ubicacionMapa": "Punto pendiente de verificar",
+      "observaciones": "Firma: 21/09/2026 en Lotes y 23/09/2026 en Seguimiento."
     }
   },
   "infancia": {
     "1": {
       "locales": "Sí",
-      "situacion": "EN FUNCIONAMIENTO",
+      "lic": "Contrato firmado",
+      "situacion": "En funcionamiento",
       "prevision": "29/09/2026",
       "operativo": true,
-      "lic": "Contrato firmado",
+      "fuentes": "Seguimiento: C14–C19. Lotes: B19.",
       "fechaContrato": "29/07/2026",
-      "autorizacion": "28/09/2026 (hoja Lotes)",
       "solicitudAutorizacion": "04/08/2026",
-      "tasas": "Pagadas",
       "amueblamiento": "Terminado",
+      "tasas": "Pagadas",
+      "autorizacion": "28/09/2026",
       "direccion": "C/ Bellver, 22 · Entresuelo 3 · 12003 Castelló de la Plana",
       "coordenadas": [
         39.983239,
         -0.034393
-      ],
-      "fuentes": "Seguimiento: C14, C16, C17; Lotes: B19."
+      ]
     },
     "2": {
       "locales": "Sí",
-      "situacion": "EN FUNCIONAMIENTO",
+      "lic": "Contrato firmado",
+      "situacion": "En funcionamiento",
       "prevision": "29/09/2026",
       "operativo": true,
-      "lic": "Contrato firmado",
+      "fuentes": "Seguimiento: D14–D19. Lotes: C19.",
       "fechaContrato": "29/07/2026",
-      "autorizacion": "28/09/2026 (hoja Lotes)",
       "solicitudAutorizacion": "04/08/2026",
-      "tasas": "Pagadas",
       "amueblamiento": "Terminado",
+      "tasas": "Pagadas",
+      "autorizacion": "28/09/2026",
       "direccion": "C/ San Manuel, 67 · Bajo · Vila-real (Castellón)",
       "coordenadas": [
         39.936959,
         -0.108105
-      ],
-      "fuentes": "Seguimiento: D14, D16, D17; Lotes: C19."
+      ]
     },
     "3": {
       "locales": "Sí",
-      "situacion": "PENDIENTE INSPECCIÓN",
-      "prevision": "2ª QUINCENA OCTUBRE",
-      "operativo": false,
       "lic": "Contrato firmado",
+      "situacion": "En funcionamiento",
+      "prevision": "23/10/2026",
+      "operativo": true,
+      "fuentes": "Seguimiento: E14–E19. Lotes: D19.",
       "fechaContrato": "29/07/2026",
       "solicitudAutorizacion": "06/07/2026",
-      "tasas": "Pagadas",
       "amueblamiento": "Terminado",
+      "tasas": "Pagadas",
+      "autorizacion": "23/10/2026",
       "direccion": "Av. Juan de Austria, 26 · Piso A · Sagunto (Valencia)",
       "coordenadas": [
         39.66624,
         -0.235209
-      ],
-      "fuentes": "Seguimiento: E14, E16, E17; Lotes: D19."
+      ]
     },
     "5": {
-      "locales": "Sí",
-      "situacion": "PENDIENTE DE DIBUJAR",
-      "prevision": "No consta en seguimiento",
+      "locales": "No",
+      "lic": "Adjudicación con recurso · pendiente de aclaración",
+      "situacion": "Sin actualización",
+      "prevision": "01/03/2027",
       "operativo": false,
-      "lic": "Discrepancia entre hojas",
-      "observaciones": "Estado de licitación por contrastar. Lotes: «adjudicado con tacrc». Seguimiento: «PENDIENTE DE ADJUDICACION DE DEFINITIVA».",
-      "fuentes": "Seguimiento: F14, F16, F17; Lotes: F19.",
-      "direccion": "C/ Mare de Déu de Campanar, 15 · Valencia",
-      "ubicacionMapa": "Dirección disponible · punto pendiente de verificar"
+      "fuentes": "Seguimiento: F14–F19. Lotes: F19.",
+      "tacrc": "Recurso indicado en Lotes",
+      "observaciones": "Seguimiento indica que la adjudicación definitiva está pendiente."
     },
     "7": {
       "locales": "Sí",
-      "situacion": "PENDIENTE INSPECCIÓN",
-      "prevision": "2ª QUINCENA OCTUBRE",
-      "operativo": false,
       "lic": "Contrato firmado",
-      "fechaContrato": "29/07/2026",
+      "situacion": "En funcionamiento",
+      "prevision": "16/12/2026",
+      "operativo": true,
+      "fuentes": "Seguimiento: G14–G19. Lotes: H19.",
       "solicitudAutorizacion": "27/07/2026",
-      "tasas": "Pagadas",
       "amueblamiento": "Terminado",
+      "tasas": "Pagadas",
+      "autorizacion": "15/12/2026",
       "direccion": "C/ Azcárraga, 37 · Bajo · 46008 Valencia",
       "coordenadas": [
         39.474073,
         -0.391001
       ],
-      "fuentes": "Seguimiento: G14, G16, G17; Lotes: H19."
+      "observaciones": "Firma: 29/07/2026 en Lotes y 26/07/2026 en Seguimiento."
     },
     "9": {
-      "locales": "No",
-      "situacion": "No consta en seguimiento",
-      "prevision": "No consta en seguimiento",
+      "locales": "Por confirmar · Sí en Seguimiento y No en Lotes",
+      "lic": "Contrato firmado",
+      "situacion": "Sin actualización",
+      "prevision": "01/03/2027",
       "operativo": false,
-      "lic": "Discrepancia entre hojas",
-      "observaciones": "Estado de licitación por contrastar. Lotes: «CONTRATO FDO 13/10/26». Seguimiento: «ADJUDICADO PENDIENTE CONTRATO».",
-      "fuentes": "Seguimiento: H14, H16, H17; Lotes: J19."
+      "fuentes": "Seguimiento: H14–H19. Lotes: J19.",
+      "fechaContrato": "13/10/2026",
+      "limite": "13/04/2027",
+      "amueblamiento": "Pedido (18/01)"
     },
     "10": {
       "locales": "Sí",
-      "situacion": "PENDIENTE MEDICIONES 22 OCT.",
-      "prevision": "2ª QUINCENA ENERO",
+      "lic": "Contrato firmado",
+      "situacion": "Pendiente presupuesto obra (inicio 9/12/26)",
+      "prevision": "2ª quincena enero",
       "operativo": false,
-      "lic": "Discrepancia entre hojas",
-      "observaciones": "Estado de licitación por contrastar. Lotes: «CONTRATO FDO 13/10/26». Seguimiento: «ADJUDICADO PENDIENTE CONTRATO».",
-      "fuentes": "Seguimiento: I14, I16, I17; Lotes: K19.",
+      "fuentes": "Seguimiento: I14–I19. Lotes: K19.",
+      "fechaContrato": "13/10/2026",
+      "solicitudAutorizacion": "30/06/2026",
+      "limite": "13/04/2027",
       "direccion": "C/ Madrid, 22–24 · Gandia (Valencia)",
-      "ubicacionMapa": "Dirección disponible · punto pendiente de verificar"
+      "ubicacionMapa": "Punto pendiente de verificar"
     },
     "13": {
       "locales": "Sí",
-      "situacion": "INICIO DE OBRAS 13/10/26",
-      "prevision": "1ª QUINCENA DICIEMBRE",
-      "operativo": false,
       "lic": "Contrato firmado",
+      "situacion": "Visita inspección 16/12/2026",
+      "prevision": "1.ª quincena de diciembre · pendiente de actualización",
+      "operativo": false,
+      "fuentes": "Seguimiento: J14–J19. Lotes: N19.",
       "fechaContrato": "29/07/2026",
-      "solicitudAutorizacion": "Pendiente de solicitar · 15/10/2026",
-      "amueblamiento": "Pedido (09/11)",
+      "solicitudAutorizacion": "27/10/2026",
+      "limite": "27/01/2027",
+      "amueblamiento": "Terminado",
       "direccion": "C/ Anguila, 1 · 03540 Alicante",
       "coordenadas": [
         38.371435,
         -0.420514
       ],
-      "fuentes": "Seguimiento: J14, J16, J17; Lotes: N19.",
       "ubicacionMapa": "Punto conservado del mapa anterior; portal 1 pendiente de verificar"
     },
     "17": {
       "locales": "Sí",
-      "situacion": "INICIO DE OBRAS 15/10/26",
-      "prevision": "1ª SEMANA NOVIEMBRE",
-      "operativo": false,
       "lic": "Contrato firmado",
+      "situacion": "En funcionamiento",
+      "prevision": "16/12/2026",
+      "operativo": true,
+      "fuentes": "Seguimiento: K14–K19. Lotes: R19. Apertura: Lotes R21.",
       "fechaContrato": "29/07/2026",
       "solicitudAutorizacion": "07/08/2026",
+      "amueblamiento": "Terminado",
       "tasas": "Pagadas",
-      "amueblamiento": "27/10/2026",
+      "autorizacion": "10/12/2026",
       "direccion": "C/ Beniarmut, 1 · 03700 Dénia (Alicante)",
       "coordenadas": [
         38.84078,
         0.10574
-      ],
-      "fuentes": "Seguimiento: K14, K16, K17; Lotes: R19."
+      ]
     }
   }
 };
@@ -412,6 +450,7 @@
       if(d.fechaContrato)facts.push(['Firma del contrato',d.fechaContrato]);
       if(d.tacrc)facts.push(['TACRC',d.tacrc]);
       if(d.prevision)facts.push([d.operativo?'Apertura confirmada':'Previsión de apertura',d.prevision]);
+      if(d.limite)facts.push(['Fecha límite',d.limite]);
       if(d.situacion)facts.push(['Situación actual',d.situacion]);
       if(d.solicitudAutorizacion)facts.push(['Solicitud autorización sanitaria',d.solicitudAutorizacion]);
       if(d.autorizacion)facts.push(['Autorización GVA',d.autorizacion]);
@@ -420,9 +459,9 @@
       const hospitals=hospitalesPorDepartamento[l.departamento]||[];
       const hospitalHtml=hospitals.length ? hospitals.map(h=>{const x=h.properties; const location=[x.CEN_NOMBCA,x.CEN_NUMCAL,x.CEN_CODPOS].filter(Boolean).join(' · '); return `<p class="address"><strong>${x.CEN_DESCLA}</strong><br>${location||'Ubicación no registrada'}</p>`;}).join('') : '<p class="address empty">Sin hospital registrado para esta zona</p>';
       const address=d.direccion||'Sin dirección de local registrada';
-      const note=d.observaciones?`<div class="panel-section"><h3>Datos por contrastar</h3><p class="address">${d.observaciones}</p></div>`:'';
+      const note=d.observaciones?`<div class="panel-section"><h3>Observaciones</h3><p class="address">${d.observaciones}</p></div>`:'';
       const locationNote=d.ubicacionMapa?`<p class="source-detail">${d.ubicacionMapa}</p>`:'';
-      const sourceNote=`<div class="panel-section source-detail"><strong>Fuente: ADJUDICACIONES HD · 21/10/2026</strong><br>Previsiones y situación: «SEGUIMIENTO Y PREV APERTURAS». Contratos y direcciones contrastados con «Lotes», «Direcciones» y «CONTRATOS LOCALES». ${d.fuentes}<br>Las previsiones sin año se conservan como aparecen en el Excel. Una fecha prevista no confirma la apertura.</div>`;
+      const sourceNote=`<div class="panel-section source-detail"><strong>Fuente: ADJUDICACIONES HD · 17/12/2026</strong><br>Previsiones y situación: «SEGUIMIENTO Y PREV APERTURAS». Contratos y direcciones contrastados con «Lotes», «Direcciones» «CONTRATOS LOCALES» y «CHECK DOC». ${d.fuentes}<br>Las previsiones sin año se conservan como aparecen en el Excel. Una fecha prevista no confirma la apertura.</div>`;
       const p=document.getElementById('lote-panel');
       p.innerHTML=`<button id="close-panel" type="button" aria-label="Cerrar ficha">×</button><h2>${loteTitle(l)}</h2><p class="area">${area}</p><div class="facts">${facts.map(([label,value])=>`<div class="fact"><dt>${label}</dt><dd>${value}</dd></div>`).join('')}</div><div class="panel-section"><h3>Dirección del local</h3><p class="address ${d.direccion?'':'empty'}">${address}</p>${locationNote}</div><div class="panel-section"><h3>Hospital de referencia</h3>${hospitalHtml}</div>${note}${sourceNote}`;
       p.classList.add('open');
