@@ -380,7 +380,7 @@
       "situacion": "Sin actualización",
       "prevision": "01/03/2027",
       "operativo": false,
-      "fuentes": "Seguimiento: F14–F19. Lotes: F19.",
+      "fuentes": "Seguimiento: F14–F19. Lotes: F19. Sin local, confirmado el 17/12/2026.",
       "tacrc": "Recurso indicado en Lotes",
       "observaciones": "Seguimiento indica que la adjudicación definitiva está pendiente."
     },
@@ -403,15 +403,21 @@
       "observaciones": "Firma: 29/07/2026 en Lotes y 26/07/2026 en Seguimiento."
     },
     "9": {
-      "locales": "Por confirmar · Sí en Seguimiento y No en Lotes",
+      "locales": "Sí",
       "lic": "Contrato firmado",
       "situacion": "Sin actualización",
       "prevision": "01/03/2027",
       "operativo": false,
-      "fuentes": "Seguimiento: H14–H19. Lotes: J19.",
+      "fuentes": "Seguimiento: H14–H19. Lotes: J19. Local y dirección confirmados internamente el 17/12/2026.",
       "fechaContrato": "13/10/2026",
       "limite": "13/04/2027",
-      "amueblamiento": "Pedido (18/01)"
+      "amueblamiento": "Pedido (18/01)",
+      "direccion": "C/ Sangre, 4 · Alzira (Valencia)",
+      "coordenadas": [
+        39.15069,
+        -0.44021
+      ],
+      "ubicacionMapa": "Ubicación aproximada junto al número 6. El portal 4 no figura en el callejero catastral consultado."
     },
     "10": {
       "locales": "Sí",
@@ -498,7 +504,7 @@
       if(d.amueblamiento)facts.push(['Amueblamiento · dato Excel',d.amueblamiento]);
       const hospitals=hospitalesPorDepartamento[l.departamento]||[];
       const hospitalHtml=hospitals.length ? hospitals.map(h=>{const x=h.properties; const location=[x.CEN_NOMBCA,x.CEN_NUMCAL,x.CEN_CODPOS].filter(Boolean).join(' · '); return `<p class="address"><strong>${x.CEN_DESCLA}</strong><br>${location||'Ubicación no registrada'}</p>`;}).join('') : '<p class="address empty">Sin hospital registrado para esta zona</p>';
-      const address=d.direccion||'Sin dirección de local registrada';
+      const address=d.direccion||(d.locales==='No'?'Sin local':'Sin dirección de local registrada');
       const note=d.observaciones?`<div class="panel-section"><h3>Observaciones</h3><p class="address">${d.observaciones}</p></div>`:'';
       const zoomLocal=d.coordenadas?'<button id="zoom-local" style="margin-top:10px;background:#112d4e" type="button">Ver local en el mapa</button>':'';
       const locationNote=d.ubicacionMapa?`<p class="source-detail">${d.ubicacionMapa}</p>`:'';
